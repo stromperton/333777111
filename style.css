@@ -1,0 +1,56 @@
+body {
+    background-color: black;
+    color: whitesmoke;
+    margin: 5%;
+    text-align: center;
+
+    font-family: "Courier New", Courier, monospace;
+
+}
+h1{
+    font-size: 3em;
+}
+
+.imgbox {
+    display: grid;
+    height: 40%;
+}
+.center-fit {
+    max-width: 40%;
+    max-height: 100vh;
+    margin: auto;
+}
+img {
+    -webkit-filter: invert(1);
+    filter: invert(1);
+    }
+
+    li{
+        margin: 0.3em;
+        text-decoration: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: magenta; 
+      }
+    a:link {
+        color: whitesmoke; 
+        /*border-bottom: 1px solid; */
+      }
+      a:visited {
+        color: whitesmoke;
+
+      }
+      a:hover {
+        color: white; 
+        border-bottom: .07em solid;
+      }
+      a:active {
+        color: magenta; 
+        border-bottom: 1px solid;
+      }
+
+section {
+    margin-bottom: 1.5em;
+}
